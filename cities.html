@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#0D0F10">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rhapsody – Cities and institutions</title>
+<meta name="description" content="Mobility evidence for cities. Rhapsody's indicators, pilot co-design and SDG alignment for authorities, agencies and planners.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rhapsody – Cities and institutions">
+<meta property="og:description" content="Mobility evidence for cities. Rhapsody's indicators, pilot co-design and SDG alignment for authorities, agencies and planners.">
+<meta property="og:image" content="assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Outfit:wght@300;500;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F6F8;--surf:#FFFFFF;--line:#D5DEE5;--tx:#111A22;--mute:#52636F;--c1:#0A8CA3;--c2:#168A31;--c3:#3446E0;--c4:#9A2EE0;--warn:#C77700;--mint:#0E9F5A;--gl:0px;--glow:.10;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0D0F10;--surf:#13181D;--line:#252D36;--tx:#F2F6F8;--mute:#9AA9B5;--c1:#2BD4E8;--c2:#55F067;--c3:#4B63FF;--c4:#BA4DFF;--warn:#FFB020;--mint:#1EFF8C;--gl:8px;--glow:.22}}
+:root[data-theme="dark"]{--bg:#0D0F10;--surf:#13181D;--line:#252D36;--tx:#F2F6F8;--mute:#9AA9B5;--c1:#2BD4E8;--c2:#55F067;--c3:#4B63FF;--c4:#BA4DFF;--warn:#FFB020;--mint:#1EFF8C;--gl:8px;--glow:.22}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);scroll-behavior:smooth;height:100%}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--tx);font:400 1rem/1.6 "DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+h1,h2,h3,.brand{font-family:Outfit,"DM Sans",system-ui,sans-serif;font-weight:600;letter-spacing:-.025em;margin:0}
+p{margin:0}a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+:focus-visible{outline:3px solid var(--c1);outline-offset:3px;border-radius:6px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:1.5rem;height:64px}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-size:1.4rem;font-weight:300;letter-spacing:0}
+.brand img{width:38px;height:38px;border-radius:10px;object-fit:cover}
+nav{margin-left:auto;display:flex;gap:1.4rem;align-items:center}
+nav a{text-decoration:none;color:var(--mute);font-size:.95rem}nav a:hover{color:var(--tx)}
+.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:999px;font-weight:700;text-decoration:none;font-size:.97rem;border:1.5px solid transparent;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+nav a.btn{color:#06141A}
+.btn.p{background:linear-gradient(90deg,var(--c1),var(--c2));color:#06141A}
+.btn.g{border-color:var(--line);color:var(--tx)}.btn.g:hover{border-color:var(--c1)}
+
+section{padding:clamp(3.5rem,8vw,6rem) 0}
+.hero{padding-top:clamp(2.5rem,6vw,5rem);overflow:hidden}
+h1{font-size:clamp(2.8rem,8vw,5.8rem);line-height:.96;max-width:16ch}
+.lede{font-size:1.2rem;color:var(--mute);max-width:48ch;margin:1.4rem 0 1.8rem}
+.acts{display:flex;gap:.8rem;flex-wrap:wrap}
+.lines{margin-top:3rem;display:grid;gap:9px}
+.lines i{display:block;height:9px;border-radius:9px;background:var(--k);transform-origin:left;animation:gr 1.2s cubic-bezier(.6,.1,.2,1) backwards;animation-delay:var(--d)}
+@keyframes gr{from{transform:scaleX(0)}}
+h2{font-size:clamp(2rem,5vw,3.2rem);line-height:1.05;max-width:22ch}
+.sub{color:var(--mute);max-width:58ch;margin-top:1rem;font-size:1.08rem}
+.grid{display:grid;gap:1rem;margin-top:2.2rem}
+.g2{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:20px;padding:1.5rem}
+.card h3{font-size:1.25rem;margin-bottom:.45rem}.card p{color:var(--mute)}
+.bar{border-left:6px solid var(--k);border-radius:6px 20px 20px 6px}
+.chips{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.chip{display:flex;align-items:center;gap:.5rem;background:var(--surf);border:1.5px solid var(--line);color:var(--tx);padding:.55rem 1rem;border-radius:999px;font:500 .93rem "DM Sans",sans-serif;cursor:pointer}
+.chip i{width:10px;height:10px;border-radius:50%;background:var(--k)}
+.chip[aria-pressed=true]{border-color:var(--k);box-shadow:0 0 0 3px color-mix(in srgb,var(--k) 25%,transparent)}
+.dash{margin-top:1.4rem;border-radius:24px;padding:1.4rem;border:2px solid transparent;background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(150deg,var(--k),var(--c4)) border-box;box-shadow:0 0 80px color-mix(in srgb,var(--k) calc(var(--glow)*100%),transparent)}
+.dash .t{font:600 1.15rem Outfit,sans-serif;margin-bottom:1rem}
+.ind{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;margin-bottom:.7rem}
+.ih{display:flex;justify-content:space-between;gap:.8rem;align-items:center;flex-wrap:wrap}
+.ih b{font:600 1.05rem Outfit,sans-serif}
+.bd{font-size:.78rem;font-weight:700;padding:.2rem .7rem;border-radius:999px;border:1.5px solid var(--b);color:var(--tx)}
+.trk{height:8px;border-radius:8px;background:var(--line);margin:.7rem 0 .5rem;overflow:hidden}
+.trk i{display:block;height:100%;width:var(--w);border-radius:8px;background:var(--k);transform-origin:left;animation:gr .9s ease-out}
+.ind p{color:var(--mute);font-size:.9rem}
+.tag,.src{font-size:.85rem;color:var(--mute);margin-top:1rem}
+.lab{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.6rem}
+.lab span{padding:.5rem 1rem;border-radius:999px;border:1.5px solid var(--k);font-weight:500}
+.steps{display:grid;gap:1rem;margin-top:2.4rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));counter-reset:s}
+.steps .card{position:relative;padding-top:3.4rem;counter-increment:s}
+.steps .card::before{content:counter(s);position:absolute;top:1.2rem;left:1.5rem;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--k);color:#06141A;font:700 1rem Outfit,sans-serif}
+.sdg{display:grid;gap:1rem;margin-top:2.2rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.sdg .card b{display:block;font:600 1.6rem Outfit,sans-serif;color:var(--k);margin-bottom:.3rem}
+.start{display:grid;gap:1.5rem;align-items:center;padding:2rem;border-radius:24px;background:linear-gradient(var(--surf),var(--surf)) padding-box,linear-gradient(120deg,var(--c1),var(--c2),var(--c3),var(--c4)) border-box;border:2px solid transparent}
+@media(min-width:860px){.start{grid-template-columns:1.4fr 1fr}}
+footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--mute);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center}
+@media(prefers-reduced-motion:reduce){.lines i,.trk i{animation:none}html{scroll-behavior:auto}.btn{transition:none}}
+.tg{font:400 .8rem "Space Mono",ui-monospace,monospace;color:var(--mint);margin-left:.8rem;letter-spacing:0}
+.tag,.src{font-family:"Space Mono",ui-monospace,monospace;font-size:.78rem}
+.ln{filter:drop-shadow(0 0 var(--gl) currentColor)}
+.hero{position:relative}
+.hero::before{content:"";position:absolute;top:-10%;right:-12%;width:min(70vw,720px);aspect-ratio:1;background:radial-gradient(circle,color-mix(in srgb,var(--c4) calc(var(--glow)*100%),transparent),transparent 65%);pointer-events:none;z-index:-1}
+.ib{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;margin-bottom:1rem;border:1.5px solid transparent;background:linear-gradient(var(--surf),var(--surf)) padding-box,linear-gradient(145deg,var(--k),color-mix(in srgb,var(--k) 14%,transparent)) border-box;box-shadow:0 10px 26px -12px color-mix(in srgb,var(--k) 80%,transparent)}
+.ib.s{width:40px;height:40px;border-radius:12px;margin:0;flex:none}
+.ico{width:26px;height:26px;fill:none;stroke:var(--k);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ib.s .ico{width:22px;height:22px}
+.ico .d{fill:var(--k);fill-opacity:.2;stroke:none}
+main>section:nth-of-type(4n+1) h2{color:var(--c1)}
+main>section:nth-of-type(4n+2) h2{color:var(--c2)}
+main>section:nth-of-type(4n+3) h2{color:var(--c4)}
+main>section:nth-of-type(4n+4) h2{color:var(--c3)}
+#proof h2:nth-of-type(2){color:var(--c4)}
+.mb{display:none;margin-left:auto;width:42px;height:42px;place-items:center;border-radius:12px;border:1.5px solid var(--line);background:none;color:var(--tx);cursor:pointer}
+@media(max-width:760px){.mb{display:grid}
+header nav{position:absolute;top:100%;left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:.2rem;margin:0;padding:.8rem 1.25rem 1.2rem;background:var(--bg);border-bottom:1px solid var(--line)}
+header nav.open{display:flex}
+header nav a:not(.btn){display:block;padding:.65rem 0;font-size:1.05rem}
+header nav a.btn{text-align:center;margin-top:.5rem}}
+nav a[aria-current]{color:var(--tx)}
+.fn{display:flex;gap:1.3rem;flex-wrap:wrap}.fn a{color:var(--mute);text-decoration:none}.fn a:hover{color:var(--tx)}
+.fp{flex-basis:100%;font-size:.85rem}
+.toast{position:fixed;left:50%;bottom:calc(1.2rem + env(safe-area-inset-bottom,0px));transform:translate(-50%,16px);opacity:0;background:var(--surf);color:var(--tx);border:1px solid var(--line);padding:.7rem 1.2rem;border-radius:999px;font-size:.92rem;pointer-events:none;transition:opacity .25s,transform .25s;z-index:40}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+.jg{display:grid;gap:2rem;margin-top:2.2rem}
+@media(min-width:960px){.jg{grid-template-columns:.85fr 1.15fr;gap:3rem;align-items:start}}
+.aud{display:grid;gap:.7rem}
+.aud button{display:grid;grid-template-columns:auto 1fr;column-gap:1rem;text-align:left;align-items:center;padding:.9rem 1.1rem;border-radius:20px;border:1.5px solid var(--line);background:var(--surf);color:var(--tx);cursor:pointer;font:inherit;transition:border-color .2s,box-shadow .2s}
+.aud .ib{grid-row:1/3;margin:0}
+.aud b{font:600 1.1rem Outfit,sans-serif;align-self:end}.aud small{color:var(--mute);align-self:start}
+.aud button[aria-selected=true]{border-color:var(--k);box-shadow:0 0 0 3px color-mix(in srgb,var(--k) 22%,transparent)}
+.js{margin-top:1.6rem}.js p{font:400 .8rem "Space Mono",ui-monospace,monospace;color:var(--mint);margin-bottom:.7rem}
+.soc{display:flex;gap:.7rem}
+.soc a{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;border:1.5px solid var(--line);background:var(--surf);color:var(--tx);transition:border-color .2s,transform .2s}
+.soc a:hover{border-color:var(--c1);transform:translateY(-2px)}
+.soc svg{width:22px;height:22px}
+.jf,.jok{background:var(--surf);border:1px solid var(--line);border-radius:28px;padding:clamp(1.2rem,3vw,2rem)}
+.jf{display:grid;gap:1.1rem}
+.jok{display:grid;gap:.8rem;justify-items:start}
+.jok[hidden],.jf[hidden],[data-for][hidden]{display:none}
+.f2{display:grid;gap:1rem}
+@media(min-width:640px){.f2{grid-template-columns:1fr 1fr}}
+.fr{border:0;padding:0;margin:0;min-width:0}
+.fr label,.fr legend{display:block;font-weight:700;font-size:.92rem;margin-bottom:.4rem;padding:0}
+.fr input[type=text],.fr input[type=email],.fr select,.fr textarea{width:100%;padding:.8rem 1rem;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--tx);font:inherit}
+.fr textarea{min-height:120px;resize:vertical}
+.fr input:focus,.fr select:focus,.fr textarea:focus{border-color:var(--c1)}
+.fr [aria-invalid=true]{border-color:var(--warn)}
+.er{display:block;color:var(--warn);font-size:.85rem;min-height:1.1em;margin:.3rem 0 0}
+.rq{color:var(--c1)}
+.cx{display:flex;flex-wrap:wrap;gap:.5rem}
+.cx label,.fr label.ck{display:flex;gap:.5rem;align-items:center;margin:0;font-weight:500;cursor:pointer}
+.cx label{padding:.45rem .85rem;border:1.5px solid var(--line);border-radius:999px;font-size:.92rem}
+.fr label.ck{align-items:flex-start;font-size:.92rem}
+.cx input,.ck input{accent-color:var(--c1)}.ck input{margin-top:.2rem;width:18px;height:18px;flex:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.fs{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.fs .btn,.jok .btn{cursor:pointer;font-family:inherit}
+@media(prefers-reduced-motion:reduce){.aud button,.soc a{transition:none}}
+.ct{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.ct a{display:flex;gap:.8rem;align-items:center;text-decoration:none;color:var(--tx);font-weight:500}
+.ct a:hover{color:var(--c1)}
+</style>
+</head>
+<body id="top">
+<header><div class="wrap nav">
+<a class="brand" href="index.html"><img alt="" src="assets/logo.jpg">Rhapsody</a>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="platform.html">Platform</a><a href="partners.html">Partners</a><a href="#top" aria-current="page">Cities</a><a class="btn p" href="#join">Get early access</a></nav><button type="button" class="mb" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+<h1>Mobility evidence your city can act on</h1>
+<p class="lede">Rhapsody gives authorities, transport agencies and planners one coordinated view of demand, bottlenecks and resource use, under agreed data governance.</p>
+<div class="acts"><a class="btn p" href="#join" data-aud="institution">Co-design the pilot</a><a class="btn g" href="#indicators">See the indicators</a></div>
+<div class="lines" aria-hidden="true"><i style="--k:linear-gradient(90deg,var(--c3),var(--c4));--d:.1s"></i><i style="--k:linear-gradient(90deg,var(--c3),var(--c4));--d:.25s"></i><i style="--k:linear-gradient(90deg,var(--c1),var(--c2));--d:.4s"></i><i style="--k:linear-gradient(90deg,var(--c1),var(--c2));--d:.55s"></i></div>
+<p class="src">Rhapsody is at MVP stage. Data access is planned, not secured, and no pilot partner is confirmed yet. Nothing on this page claims launched operations or measured impact.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>Who this is for</h2>
+<div class="grid g2">
+<div class="card bar" style="--k:var(--c1)"><span class="ib"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="d" d="M3 9.5L12 4l9 5.5z"/><path d="M3 9.5L12 4l9 5.5zM5.5 12v6M10 12v6M14 12v6M18.5 12v6M3 20.5h18"/></svg></span><h3>Local and regional authorities</h3><p>A consistent view of how people move, and where the system is under strain.</p></div>
+<div class="card bar" style="--k:var(--c2)"><span class="ib"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect class="d" x="4.5" y="3.5" width="15" height="14.5" rx="3.5"/><rect x="4.5" y="3.5" width="15" height="14.5" rx="3.5"/><path d="M4.5 11h15M8 21v-3M16 21v-3"/><circle cx="8.5" cy="14.5" r=".7"/><circle cx="15.5" cy="14.5" r=".7"/></svg></span><h3>Transport agencies and public entities</h3><p>Better coordination with the operators and services you oversee.</p></div>
+<div class="card bar" style="--k:var(--c4)"><span class="ib"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle class="d" cx="10.5" cy="10.5" r="6.5"/><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M8 12l1.8-2 1.7 1.2L13.5 8.5"/></svg></span><h3>Planning and research institutions</h3><p>Structured, aggregated mobility data for studies and infrastructure analysis.</p></div>
+<div class="card bar" style="--k:var(--c3)"><span class="ib"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="d" d="M12 20s-8-4.7-8-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 8 2.4C20 15.3 12 20 12 20z"/><path d="M12 20s-8-4.7-8-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 8 2.4C20 15.3 12 20 12 20z"/></svg></span><h3>Accessibility and sustainability groups</h3><p>Transparent accessibility information and low-emission journey options.</p></div>
+</div></div></section>
+
+<section id="indicators"><div class="wrap">
+<h2>Indicators, labelled by how they were obtained</h2>
+<p class="sub">Choose a view to preview the kind of indicators an institutional dashboard would track.</p>
+<div class="chips" id="vw" role="group" aria-label="Dashboard view"></div>
+<div class="dash" id="dash" aria-live="polite"></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>We measure impact. We don’t assume it.</h2>
+<p class="sub">Rhapsody will establish a baseline during the pilot and report attributable changes, not assumptions from deployment alone.</p>
+<div class="lab"><span style="--k:var(--c2)">Measured results</span><span style="--k:var(--c1)">Modelled estimates</span><span style="--k:var(--c4)">Projected targets</span></div>
+<p class="src">No savings or emissions reductions are claimed before third-party validation.</p>
+</div></section>
+
+<section id="pilot"><div class="wrap">
+<h2>How a pilot would be co-designed</h2>
+<p class="sub">We start with stakeholders who control services and data, then grow passenger adoption through usefulness.</p>
+<div class="steps">
+<div class="card" style="--k:var(--c1)"><h3>Agree scope and permissions</h3><p>Define institutional access, data permissions and the public-value outcomes to measure.</p></div>
+<div class="card" style="--k:var(--c3)"><h3>Integrate and test</h3><p>Connect data sources, test the integrations and build the dashboard capabilities.</p></div>
+<div class="card" style="--k:var(--c2)"><h3>Measure and report</h3><p>Compare against the baseline and publish results with their evidence level.</p></div>
+</div>
+<div class="grid g2" style="margin-top:1.4rem">
+<div class="card bar" style="--k:var(--c4)"><h3>What we ask of institutions</h3><p>Enable data access, integration and testing, and help define measurable outcomes.</p></div>
+<div class="card bar" style="--k:var(--c2)"><h3>What comes later</h3><p>Aggregated city indicators and planning insights, but only when institutional partnerships, reliable data and sustainable economics exist.</p></div>
+</div></div></section>
+
+<section><div class="wrap">
+<h2>Aligned with global goals</h2>
+<div class="sdg">
+<div class="card" style="--k:var(--c4)"><span class="ib"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle class="d" cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="3"/><circle cx="4.5" cy="5.5" r="1.8"/><circle cx="19.5" cy="5.5" r="1.8"/><circle cx="4.5" cy="18.5" r="1.8"/><circle cx="19.5" cy="18.5" r="1.8"/><path d="M6 7l4 3.5M18 7l-4 3.5M6 17l4-3.5M18 17l-4-3.5"/></svg></span><b>SDG 9</b><p>Industry, innovation and infrastructure: digital infrastructure for local operators.</p></div>
+<div class="card" style="--k:var(--c3)"><span class="ib"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="d" d="M5 8l-3 7a3.5 3.5 0 0 0 6 0zM19 8l-3 7a3.5 3.5 0 0 0 6 0z"/><path d="M12 4v16M7 20h10M5 8h14M5 8l-3 7a3.5 3.5 0 0 0 6 0zM19 8l-3 7a3.5 3.5 0 0 0 6 0z"/></svg></span><b>SDG 10</b><p>Reduced inequalities: accessible and affordable mobility.</p></div>
+<div class="card" style="--k:var(--c1)"><span class="ib"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect class="d" x="3" y="9" width="7" height="12" rx="1.5"/><rect class="d" x="12" y="3.5" width="9" height="17.5" rx="1.5"/><rect x="3" y="9" width="7" height="12" rx="1.5"/><rect x="12" y="3.5" width="9" height="17.5" rx="1.5"/><path d="M5.5 12.5h2M5.5 16h2M15 7.5h3M15 11.5h3M15 15.5h3"/></svg></span><b>SDG 11</b><p>Sustainable cities: shared, public and active transport.</p></div>
+<div class="card" style="--k:var(--c2)"><span class="ib"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle class="d" cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c3 3 3 16.5 0 19M12 2.5c-3 3-3 16.5 0 19"/></svg></span><b>SDG 13</b><p>Climate action: lower-emission journey choices.</p></div>
+</div>
+<p class="src">Alignment describes our intent and will be tested through pilot measurement.</p>
+</div></section>
+
+<section id="start"><div class="wrap">
+<div class="start">
+<div><h2>Let’s design the first pilot together</h2>
+<p class="sub">We’re looking for institutions to enable data access, integration and testing, and to co-design outcomes that matter to residents.</p></div>
+<div><a class="btn p" href="#join" data-aud="institution">Start the conversation</a></div>
+</div></div></section>
+
+<section id="join"><div class="wrap">
+<h2>Co-design the first pilot</h2>
+<p class="sub">Tell us about your institution and the outcomes you would like to measure.</p>
+<div class="jg">
+<div class="jl">
+<div class="aud" role="tablist" aria-label="I am a"><button type="button" role="tab" data-a="traveller" aria-selected="false" style="--k:var(--c1)"><span class="ib"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle class="d" cx="9" cy="8" r="3.2"/><circle cx="9" cy="8" r="3.2"/><path d="M3 20v-2a5 5 0 0 1 10 0v2"/><circle cx="17.5" cy="9.5" r="2.4"/><path d="M16 14.6a4.4 4.4 0 0 1 5.5 4.2V20"/></svg></span><b>Traveller</b><small>Join the early-access list</small></button><button type="button" role="tab" data-a="partner" aria-selected="false" style="--k:var(--c3)"><span class="ib"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect class="d" x="2.5" y="6" width="11" height="10" rx="2"/><rect x="2.5" y="6" width="11" height="10" rx="2"/><path d="M13.5 9.5h4l3 3.2V16h-7"/><circle cx="7" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/></svg></span><b>Operator or partner</b><small>Connect your fleet, parking or service</small></button><button type="button" role="tab" data-a="institution" aria-selected="true" style="--k:var(--c4)"><span class="ib"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="d" d="M3 9.5L12 4l9 5.5z"/><path d="M3 9.5L12 4l9 5.5zM5.5 12v6M10 12v6M14 12v6M18.5 12v6M3 20.5h18"/></svg></span><b>City or funder</b><small>Help design and measure the pilot</small></button></div>
+<div class="js"><p>Follow Rhapsody</p><div class="soc"><a href="https://ma.linkedin.com/company/streetrapshody" target="_blank" rel="noopener" aria-label="Rhapsody on LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4.5"/><path d="M8 10.5V16M11.8 16v-5.5M11.8 13.2a2.5 2.5 0 0 1 5 0V16"/><circle cx="8" cy="7.8" r=".7" fill="currentColor"/></svg></a><a href="https://www.instagram.com/streetrapshody/" target="_blank" rel="noopener" aria-label="Rhapsody on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor"/></svg></a><a href="https://wa.me/212726238993" target="_blank" rel="noopener" aria-label="Chat with Rhapsody on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.6 20.4l1.3-4.3A8.5 8.5 0 1 1 8 19.3z"/><path d="M9.2 8.6c-.3 1.9 2.2 5.4 5.6 5.9.8.1 1.6-.4 1.7-1.2l-2-1-.9.9c-1.1-.4-2.1-1.4-2.5-2.5l.9-.9-1-2c-.8 0-1.6.3-1.8.8z"/></svg></a></div></div><div class="js"><p>Or reach us directly</p><ul class="ct"><li><a href="mailto:contact@streetrhapsody.net"><span class="ib s" style="--k:var(--c1)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect class="d" x="3" y="5.5" width="18" height="13" rx="3"/><rect x="3" y="5.5" width="18" height="13" rx="3"/><path d="M4 8l8 5.5L20 8"/></svg></span>contact@streetrhapsody.net</a></li><li><a href="https://wa.me/212726238993" target="_blank" rel="noopener"><span class="ib s" style="--k:var(--c2)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="d" d="M3.6 20.4l1.3-4.3A8.5 8.5 0 1 1 8 19.3z"/><path d="M3.6 20.4l1.3-4.3A8.5 8.5 0 1 1 8 19.3z"/><path d="M9.2 8.6c-.3 1.9 2.2 5.4 5.6 5.9.8.1 1.6-.4 1.7-1.2l-2-1-.9.9c-1.1-.4-2.1-1.4-2.5-2.5l.9-.9-1-2c-.8 0-1.6.3-1.8.8z"/></svg></span>WhatsApp: +212 726 238 993</a></li></ul></div>
+</div>
+<div>
+<form class="jf" id="jf" novalidate aria-label="Contact and early-access form">
+<div class="f2">
+<div class="fr"><label for="jf-name">Full name <span class="rq">*</span></label><input type="text" id="jf-name" name="name" autocomplete="name" required aria-describedby="je-name"><span class="er" id="je-name" role="alert"></span></div>
+<div class="fr"><label for="jf-email">Email <span class="rq">*</span></label><input type="email" id="jf-email" name="email" autocomplete="email" required aria-describedby="je-email"><span class="er" id="je-email" role="alert"></span></div>
+</div>
+<div class="f2">
+<div class="fr" data-for="partner institution"><label for="jf-org">Organisation <span class="rq">*</span></label><input type="text" id="jf-org" name="organisation" autocomplete="organization" required aria-describedby="je-org"><span class="er" id="je-org" role="alert"></span></div>
+<div class="fr" data-for="traveller"><label for="jf-city">City</label><input type="text" id="jf-city" name="city" value="Casablanca" autocomplete="address-level2"></div>
+<div class="fr" data-for="partner"><label for="jf-type">What do you operate?</label><select id="jf-type" name="type"><option>Parking</option><option>Rental or shared mobility</option><option>Fleet or delivery</option><option>Transit operator</option><option>EV charging</option><option>Other</option></select></div>
+<div class="fr" data-for="institution"><label for="jf-itype">Type of organisation</label><select id="jf-itype" name="orgtype"><option>Public authority</option><option>Transport agency</option><option>Research or university</option><option>Funder or investor</option><option>NGO</option><option>Other</option></select></div>
+<div class="fr" data-for="partner"><label for="jf-size">Fleet or capacity (optional)</label><input type="text" id="jf-size" name="capacity" placeholder="For example, 40 vehicles or 300 spaces"></div>
+<div class="fr" data-for="institution"><label for="jf-goal">What would you like to explore?</label><select id="jf-goal" name="goal"><option>A pilot</option><option>Data and indicators</option><option>Funding or partnership</option><option>Something else</option></select></div>
+</div>
+<fieldset class="fr cxs" data-for="traveller"><legend>How do you move today? (optional)</legend><div class="cx"><label><input type="checkbox" name="modes" value="Tram"> Tram</label><label><input type="checkbox" name="modes" value="Bus"> Bus</label><label><input type="checkbox" name="modes" value="Taxi or ride-hailing"> Taxi or ride-hailing</label><label><input type="checkbox" name="modes" value="Car"> Car</label><label><input type="checkbox" name="modes" value="Bike or scooter"> Bike or scooter</label><label><input type="checkbox" name="modes" value="Walking"> Walking</label></div></fieldset>
+<div class="fr" data-for="traveller"><label class="ck"><input type="checkbox" name="accessibility" value="yes"><span>I would like accessibility options to be considered</span></label></div>
+<div class="fr"><label for="jf-msg"><span id="jf-lm">Anything you would like us to know? (optional)</span> <span class="rq" id="jf-rq" hidden>*</span></label><textarea id="jf-msg" name="message" aria-describedby="je-msg"></textarea><span class="er" id="je-msg" role="alert"></span></div>
+<div class="fr"><label class="ck"><input type="checkbox" id="jf-ok" name="consent" required aria-describedby="je-ok"><span>I agree to be contacted about Rhapsody. <span class="rq">*</span></span></label><span class="er" id="je-ok" role="alert"></span></div>
+<input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="fs"><button type="submit" class="btn p" id="jf-go">Request early access</button><span class="tag" style="margin:0">We only use your details to reply about Rhapsody.</span></div>
+<p class="er" id="je-form" role="alert"></p>
+</form>
+<div class="jok" id="jok" hidden tabindex="-1"><span class="ib" style="--k:var(--c2)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect class="d" x="3.5" y="5" width="17" height="15.5" rx="3"/><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M9 15l2.2 2.2L15.5 13"/></svg></span><h3 id="jok-h">Thank you</h3><p id="jok-p"></p><p class="tag" id="jok-n"></p><button type="button" class="btn g" id="jok-r">Send another message</button></div>
+</div>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span class="brand" style="font-size:1.1rem">Rhapsody<span class="tg">tune the city</span></span><div class="fn"><a href="index.html">Home</a><a href="platform.html">Platform</a><a href="partners.html">Partners</a><a href="#top">Cities</a><a href="mailto:contact@streetrhapsody.net">contact@streetrhapsody.net</a></div><div class="soc"><a href="https://ma.linkedin.com/company/streetrapshody" target="_blank" rel="noopener" aria-label="Rhapsody on LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4.5"/><path d="M8 10.5V16M11.8 16v-5.5M11.8 13.2a2.5 2.5 0 0 1 5 0V16"/><circle cx="8" cy="7.8" r=".7" fill="currentColor"/></svg></a><a href="https://www.instagram.com/streetrapshody/" target="_blank" rel="noopener" aria-label="Rhapsody on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor"/></svg></a><a href="https://wa.me/212726238993" target="_blank" rel="noopener" aria-label="Chat with Rhapsody on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.6 20.4l1.3-4.3A8.5 8.5 0 1 1 8 19.3z"/><path d="M9.2 8.6c-.3 1.9 2.2 5.4 5.6 5.9.8.1 1.6-.4 1.7-1.2l-2-1-.9.9c-1.1-.4-2.1-1.4-2.5-2.5l.9-.9-1-2c-.8 0-1.6.3-1.8.8z"/></svg></a></div><p class="fp">&copy; 2026 Streetrhapsody SARL, Casablanca, Morocco. Rhapsody is a product of Streetrhapsody SARL.</p><p class="fp">Screens, maps and figures shown are concept previews with sample data.</p></div></footer>
+
+<script>
+(function(){
+var M={m:["Measured","var(--c2)"],o:["Modelled","var(--c1)"],p:["Projected","var(--c4)"]};
+var V=[
+["Operations","var(--c1)","Operational view",[["Vehicle kilometres","m",70,"Total distance travelled, plus avoidable distance where a valid counterfactual exists."],["Vehicle occupancy","m",52,"Average passengers per vehicle and change in utilisation."],["Empty or duplicated journeys","o",34,"Distance and frequency of unoccupied or overlapping trips, where data permits."]]],
+["Environment","var(--c2)","Environmental view",[["Energy intensity","o",45,"Estimated or measured kWh per passenger-kilometre, by vehicle and energy type."],["GHG emissions","o",38,"Estimated CO\u2082e using disclosed factors, boundaries and assumptions."],["Low-emission journey share","p",60,"A target to be set with institutions, not a result."]]],
+["Inclusion","var(--c3)","Inclusion view",[["Accessibility information coverage","m",48,"How much of the network has transparent, verified accessibility details."],["Support issues resolved","m",66,"Reports sent through the structured support channel, and how they were resolved."],["Information gaps identified","m",30,"Gaps in passenger information that affect how people travel."]]]
+];
+var vw=document.getElementById("vw"),ds=document.getElementById("dash");
+function sh(i){var v=V[i];
+vw.querySelectorAll(".chip").forEach(function(b,j){b.setAttribute("aria-pressed",j===i)});
+ds.style.setProperty("--k",v[1]);
+ds.innerHTML='<div class="t">'+v[2]+'</div>'+v[3].map(function(r){var m=M[r[1]];return'<div class="ind"><div class="ih"><b>'+r[0]+'</b><span class="bd" style="--b:'+m[1]+'">'+m[0]+'</span></div><div class="trk" aria-hidden="true"><i style="--w:'+r[2]+'%"></i></div><p>'+r[3]+'</p></div>'}).join("")+'<p class="tag">Illustrative layout. Bars are not real results.</p>';}
+V.forEach(function(v,i){var b=document.createElement("button");b.className="chip";b.style.setProperty("--k",v[1]);b.innerHTML="<i></i>"+v[0];b.onclick=function(){sh(i)};vw.appendChild(b)});
+sh(0);
+})();
+(function(){var b=document.querySelector(".mb"),n=document.querySelector("header nav");
+if(b&&n){b.onclick=function(){var o=n.classList.toggle("open");b.setAttribute("aria-expanded",o)};n.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){n.classList.remove("open");b.setAttribute("aria-expanded","false")})})}
+var t=document.createElement("div");t.className="toast";t.setAttribute("role","status");document.body.appendChild(t);var tm;
+document.querySelectorAll('a[href="#"],a[data-store]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();t.textContent=a.dataset.msg||"Store links are coming soon.";t.classList.add("on");clearTimeout(tm);tm=setTimeout(function(){t.classList.remove("on")},2600)})})})();
+(function(){var F=document.getElementById("jf");if(!F)return;
+var CFG={email:"contact@streetrhapsody.net",endpoint:""};/* TODO: set email (mailto fallback) or endpoint (form service URL) when ready */
+var A={traveller:{btn:"Request early access",msg:"Anything you would like us to know? (optional)",req:false,ty:"You are on the list. We will email you when the pilot opens."},partner:{btn:"Become a pilot partner",msg:"Tell us about your service and what you would like to achieve.",req:true,ty:"We have your details and will get back to you about the pilot."},institution:{btn:"Talk to us",msg:"Tell us about your city or institution and what you would like to explore.",req:true,ty:"We will get back to you to discuss how to design and measure the pilot."}};
+var cur="traveller",tabs=[].slice.call(document.querySelectorAll(".aud button"));
+var msg=document.getElementById("jf-msg"),ok=document.getElementById("jok");
+function setA(a){cur=a;tabs.forEach(function(t){var on=t.dataset.a===a;t.setAttribute("aria-selected",on);t.tabIndex=on?0:-1});
+F.querySelectorAll("[data-for]").forEach(function(g){var on=g.dataset.for.split(" ").indexOf(a)>-1;g.hidden=!on;g.querySelectorAll("input,select,textarea").forEach(function(i){i.disabled=!on})});
+document.getElementById("jf-go").textContent=A[a].btn;document.getElementById("jf-lm").textContent=A[a].msg;
+msg.required=A[a].req;document.getElementById("jf-rq").hidden=!A[a].req;
+F.querySelectorAll("[aria-invalid]").forEach(function(i){i.removeAttribute("aria-invalid")});F.querySelectorAll(".er").forEach(function(e){e.textContent=""})}
+var def=tabs.filter(function(t){return t.getAttribute("aria-selected")==="true"})[0];
+tabs.forEach(function(t,i){t.addEventListener("click",function(){setA(t.dataset.a)});
+t.addEventListener("keydown",function(e){var k=e.key,n=null;if(k==="ArrowDown"||k==="ArrowRight")n=tabs[(i+1)%tabs.length];if(k==="ArrowUp"||k==="ArrowLeft")n=tabs[(i+tabs.length-1)%tabs.length];if(n){e.preventDefault();n.focus();setA(n.dataset.a)}})});
+document.querySelectorAll("[data-aud]").forEach(function(l){l.addEventListener("click",function(){setA(l.dataset.aud)})});
+function err(id,t,inp){var e=document.getElementById(id);if(e)e.textContent=t;if(inp){if(t)inp.setAttribute("aria-invalid","true");else inp.removeAttribute("aria-invalid")}return !!t}
+function val(){var bad=[],n=F.elements.name,m=F.elements.email,o=F.elements.organisation,c=F.elements.consent;
+if(err("je-name",n.value.trim()?"":"Please enter your name.",n))bad.push(n);
+if(err("je-email",/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m.value.trim())?"":"Please enter a valid email address.",m))bad.push(m);
+if(!o.disabled&&err("je-org",o.value.trim()?"":"Please enter your organisation.",o))bad.push(o);
+if(msg.required&&err("je-msg",msg.value.trim()?"":"Please tell us a little more.",msg))bad.push(msg);else if(!msg.required)err("je-msg","",msg);
+if(err("je-ok",c.checked?"":"Please confirm so we can contact you.",c))bad.push(c);
+return bad}
+function done(d,note){F.hidden=true;ok.hidden=false;document.getElementById("jok-h").textContent="Thank you, "+(d.name.split(" ")[0]||"friend");
+document.getElementById("jok-p").textContent=A[cur].ty;document.getElementById("jok-n").textContent=note||"";ok.focus()}
+F.addEventListener("submit",function(e){e.preventDefault();var bad=val();if(bad.length){bad[0].focus();return}
+var d={audience:cur,name:F.elements.name.value.trim(),email:F.elements.email.value.trim(),message:msg.value.trim()};
+["organisation","city","type","orgtype","capacity","goal"].forEach(function(k){var i=F.elements[k];if(i&&!i.disabled&&i.value)d[k]=i.value.trim()});
+if(cur==="traveller"){d.modes=[].map.call(F.querySelectorAll('input[name="modes"]:checked'),function(x){return x.value}).join(", ");d.accessibility=F.elements.accessibility.checked?"yes":"no"}
+if(F.elements.website.value){done(d,"");return}
+var go=document.getElementById("jf-go"),fe=document.getElementById("je-form");fe.textContent="";
+if(CFG.endpoint){go.disabled=true;fetch(CFG.endpoint,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(d)}).then(function(r){if(!r.ok)throw 0;done(d,"")}).catch(function(){fe.textContent="Sorry, the message could not be sent. Please try again in a moment."}).then(function(){go.disabled=false})}
+else if(CFG.email){var b=Object.keys(d).map(function(k){return k+": "+d[k]}).join("\n");window.location.href="mailto:"+CFG.email+"?subject="+encodeURIComponent("Rhapsody: "+A[cur].btn)+"&body="+encodeURIComponent(b);done(d,"Your email app should open with the message ready to send. If it does not, write to contact@streetrhapsody.net.")}
+else{done(d,"Preview mode: nothing was sent. Connect an email address or form service to receive messages.")}});
+document.getElementById("jok-r").addEventListener("click",function(){F.reset();setA(cur);ok.hidden=true;F.hidden=false;F.elements.name.focus()});
+setA(def?def.dataset.a:"traveller");
+})();
+</script>
+</body>
+</html>
