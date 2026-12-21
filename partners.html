@@ -145,6 +145,26 @@ nav a[aria-current]{color:var(--tx)}
 .ct a{display:flex;gap:.8rem;align-items:center;text-decoration:none;color:var(--tx);font-weight:500}
 .ct a:hover{color:var(--c1)}
 .pscene{margin-top:2.4rem;overflow:hidden}
+  .service-labels {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.service-labels span {
+  text-align: center;
+  color: var(--mint);
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 640px) {
+  .service-labels {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
 #ps{display:block;width:100%;height:auto;overflow:visible}
 .bp{stroke-dasharray:1;stroke-dashoffset:1;animation:skdr 1.2s ease-out forwards;animation-delay:var(--d)}
 .bf{fill:url(#sf);fill-opacity:0;animation:skdr 1.2s ease-out forwards,skfi 1s ease forwards;animation-delay:var(--d),calc(var(--d) + 1.1s)}
